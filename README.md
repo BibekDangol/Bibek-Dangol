@@ -31,8 +31,6 @@
 <img src="https://img.shields.io/badge/scikit--learn-20232A?style=flat&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/OpenCV-20232A?style=flat&logo=opencv&logoColor=5C3EE8" alt="OpenCV"/>
 <img src="https://img.shields.io/badge/MySQL-20232A?style=flat&logo=mysql&logoColor=4479A1" alt="MySQL"/>
-<img src="https://img.shields.io/badge/AWS-20232A?style=flat" alt="AWS"/>
-<img src="https://img.shields.io/badge/Google_Cloud-20232A?style=flat&logo=googlecloud&logoColor=4285F4" alt="Google Cloud"/>
 <img src="https://img.shields.io/badge/Git-20232A?style=flat&logo=git&logoColor=F05032" alt="Git"/>
 </p>
 
