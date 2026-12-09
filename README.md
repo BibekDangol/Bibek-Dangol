@@ -21,17 +21,19 @@
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native"/>
+<img src="https://img.shields.io/badge/JavaScript-20232A?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Supabase-20232A?style=flat&logo=supabase&logoColor=3ECF8E" alt="Supabase"/>
+<img src="https://img.shields.io/badge/Python-20232A?style=flat&logo=python&logoColor=3776AB" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-20232A?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/PyTorch-20232A?style=flat&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TensorFlow-20232A?style=flat&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/scikit--learn-20232A?style=flat&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/OpenCV-20232A?style=flat&logo=opencv&logoColor=5C3EE8" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/MySQL-20232A?style=flat&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+<img src="https://img.shields.io/badge/AWS-20232A?style=flat" alt="AWS"/>
+<img src="https://img.shields.io/badge/Google_Cloud-20232A?style=flat&logo=googlecloud&logoColor=4285F4" alt="Google Cloud"/>
+<img src="https://img.shields.io/badge/Git-20232A?style=flat&logo=git&logoColor=F05032" alt="Git"/>
 </p>
 
 <p><img align="center" src="https://streak-stats.demolab.com/?user=bibekdangol" alt="GitHub streak stats" /></p>
